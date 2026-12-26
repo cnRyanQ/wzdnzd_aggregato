@@ -2,6 +2,10 @@ name: Delete
 on:
   schedule:
     - cron: "0 0 * * SUN"
+  workflow_dispatch:
+
+permissions:
+  actions: write
 
 jobs:
   del_runs:
